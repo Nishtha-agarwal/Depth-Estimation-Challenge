@@ -19,5 +19,4 @@ Goals: Develop innovative techniques to handle the degradations. Explore and com
 
 Evaluation:
 Submissions will be evaluated based on the accuracy of the predicted depth maps using metrics like:
-
-Root Mean Squared Error (RMSE) Note: Please note that after you generated your depth predictions, use the imgs2csv.py file to convert the directory of images to csv and submit that csv in kaggle.
+Root Mean Squared Error (RMSE)
